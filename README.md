@@ -62,3 +62,4 @@ Create one dedicated test instance and snapshot it before installing anything. T
 Bluestacks 10 X64 is a product of BlueStack Systems, Inc. Android is a trademark of Google LLC. Windows is a trademark of Microsoft Corporation. This page is an independent discussion, not an official vendor document.
 
 <!-- m:605ce862aa -->
+
